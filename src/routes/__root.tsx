@@ -82,9 +82,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Edição Nº 1 · Andrade Ribeiro" },
+      { title: "Edição Nº 1 · Helena e Tomás" },
       { name: "description", content: "Convite de casamento de Helena e Tomás e painel dos noivos." },
-      { property: "og:title", content: "Edição Nº 1 · Andrade Ribeiro" },
+      { property: "og:title", content: "Edição Nº 1 · Helena e Tomás" },
       {
         property: "og:description",
         content: "Convite de casamento de Helena e Tomás e painel dos noivos.",

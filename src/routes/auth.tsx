@@ -51,7 +51,7 @@ function AuthPage() {
     <main className="flex min-h-screen flex-col justify-between bg-background px-[22px] py-7 text-foreground">
       <div className="mx-auto flex w-full max-w-[560px] justify-between border-b border-border pb-2 font-sans text-[13px] text-muted-foreground">
         <span>Edição Nº 1</span>
-        <span>Andrade Ribeiro</span>
+        <span>Helena e Tomás</span>
       </div>
 
       <div className="mx-auto w-full max-w-[560px]">

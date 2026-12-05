@@ -13,10 +13,10 @@ import { SITUACAO_PRESENTE, resumirConfirmacoes } from "@/lib/rsvp";
 export const Route = createFileRoute("/_authenticated/painel")({
   head: () => ({
     meta: [
-      { title: "Painel dos noivos · Andrade Ribeiro" },
+      { title: "Painel dos noivos · Helena e Tomás" },
       { name: "description", content: "Recados e lista de presença do convite." },
       { name: "robots", content: "noindex" },
-      { property: "og:title", content: "Painel dos noivos · Andrade Ribeiro" },
+      { property: "og:title", content: "Painel dos noivos · Helena e Tomás" },
       { property: "og:description", content: "Recados e lista de presença do convite." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },

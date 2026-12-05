@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Edição Nº 1 · Andrade Ribeiro</title>
+<title>Edição Nº 1 · Helena e Tomás</title>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&amp;family=Inter+Tight:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <style>
 :root{--paper:#F4F2ED;--ink:#0E0E0E;--red:#D8381F;--grey:#8C8A85;--rule:rgba(14,14,14,.85);--soft:rgba(14,14,14,.66);
@@ -27,6 +27,7 @@ a{color:inherit}
 .ml{display:block;overflow:hidden;font-weight:500;font-size:min(25vw,128px);line-height:.84;letter-spacing:-.045em;padding-bottom:.04em;font-variation-settings:"opsz" 72}
 .ml span{display:inline-block;transform:translateY(108%);animation:up 1s cubic-bezier(.2,.8,.2,1) calc(var(--i)*65ms + .3s) forwards}
 .ml.b span{animation-delay:calc(var(--i)*65ms + .75s)}
+#cover h1 .ml{font-size:min(22vw,128px);white-space:nowrap;padding-top:.08em;margin-top:-.08em}
 @keyframes up{to{transform:none}}
 .issue{display:flex;align-items:flex-end;justify-content:space-between;margin-top:26px;border-top:1px solid var(--rule);padding-top:10px}
 .no{font-size:min(30vw,150px);line-height:.8;font-weight:300;font-style:italic;color:var(--red);letter-spacing:-.05em;overflow:hidden;opacity:0;animation:land 1.2s cubic-bezier(.2,.8,.2,1) 1.9s forwards}
@@ -121,7 +122,7 @@ footer .ml{font-size:min(17vw,86px)}footer .ml span{animation:none;transform:non
 <div id="cover">
  <div class="inner top"><span class="meta">Edição de casamento</span><span class="meta">Petrópolis, RJ</span></div>
  <div class="inner">
-  <h1 aria-label="Andrade Ribeiro"><span class="ml" data-t="Andrade"></span><span class="ml b" data-t="Ribeiro"></span></h1>
+  <h1 aria-label="Helena e Tomás"><span class="ml" data-t="Helena"></span><span class="ml b" data-t="e Tomás"></span></h1>
   <div class="issue"><div class="no" aria-hidden="true">Nº 1</div><div class="dt">20 de março<br>de 2027</div></div>
  </div>
  <div class="inner cl"><p>Helena e Tomás se casam. Esta é a edição de colecionador.</p><button id="openBtn" type="button"><span>Abrir a edição</span><span>p. 02</span></button></div>
@@ -133,7 +134,7 @@ footer .ml{font-size:min(17vw,86px)}footer .ml span{animation:none;transform:non
 
 <main>
 <section id="sumario" data-name="Sumário">
- <div class="head"><span class="meta">p. 02</span><span class="meta">Andrade Ribeiro, Nº 1</span></div>
+ <div class="head"><span class="meta">p. 02</span><span class="meta">Helena e Tomás, Nº 1</span></div>
  <h2 class="wp">Nesta edição</h2>
  <nav class="toc fd" aria-label="Sumário">
   <a href="#historia"><span class="meta">04</span><strong>A História<em>Como dois leitores se encontraram</em></strong></a>
@@ -147,13 +148,13 @@ footer .ml{font-size:min(17vw,86px)}footer .ml span{animation:none;transform:non
  <div class="head"><span class="meta">p. 04</span><span class="meta">Reportagem de capa</span></div>
  <h2 class="wp">A história de duas pessoas, contada devagar</h2>
  <p class="lede fd">Ela entrou na livraria para fugir da chuva. Ele já estava no corredor de poesia, com o último exemplar nas mãos.</p>
- <figure class="fd"><div class="ph wp" data-l="Foto 01 · Lisboa, 2019"></div><figcaption class="meta">O primeiro encontro. Substitua por uma foto do casal.</figcaption></figure>
+ <figure class="fd"><div class="ph wp" data-l="Foto 01 · Lisboa, 2019" style="background:url('/__l5e/assets-v1/b467395f-c387-4a54-910e-bcd8ebdb1d03/casal-foto-01.jpeg') center/cover no-repeat"></div><figcaption class="meta">O primeiro encontro.</figcaption></figure>
  <div class="essay fd">
   <p class="first">Foram seis anos entre cidades, mudanças e mensagens de madrugada. Aprenderam a cozinhar o mesmo prato em fusos diferentes e a medir distâncias em voos, não em quilômetros.</p>
   <p>Na primavera passada, ele pediu que ela o encontrasse no quintal da avó. Havia café esfriando na mesa e hortênsias demais.</p>
  </div>
  <p class="pull fd">“Ela respondeu antes de ele terminar a pergunta.”</p>
- <figure class="fd"><div class="ph w wp" data-l="Foto 02 · Quintal, 2026"></div><figcaption class="meta">O pedido, entre as hortênsias.</figcaption></figure>
+ <figure class="fd"><div class="ph w wp" data-l="Foto 02 · Quintal, 2026" style="background:url('/__l5e/assets-v1/3d40469d-2acb-4312-b9e2-40865fce46f1/casal-foto-02.jpeg') center 78%/cover no-repeat"></div><figcaption class="meta">O pedido, entre as hortênsias.</figcaption></figure>
  <div class="essay fd"><p>Agora convidam quem esteve por perto em cada capítulo para o próximo.</p></div>
 </section>
 
@@ -203,7 +204,7 @@ footer .ml{font-size:min(17vw,86px)}footer .ml span{animation:none;transform:non
  <div id="rcpt"><span class="meta">Assinatura confirmada</span><div class="no2" id="rn">Nº 001</div><dl id="rd"></dl><p class="meta" style="margin-top:16px">Guarde esta página. Enviaremos o endereço exato e lembretes por e-mail.</p></div>
 </section>
 </main>
-<footer><div class="inner"><span class="ml" data-t="Até lá."></span><p class="meta" style="margin-top:12px">Helena Ribeiro e Tomás Andrade · 20.03.2027</p></div></footer>
+<footer><div class="inner"><span class="ml" data-t="Até lá."></span><p class="meta" style="margin-top:12px">Helena e Tomás · 20.03.2027</p></div></footer>
 
 <script>
 (function(){

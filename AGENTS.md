@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- `/` serves the user's invitation HTML verbatim from `src/lib/convite.html.txt` through the server handler in `src/routes/index.tsx`; never port it to React or let `src/styles.css` reach it. Why: the user requires the invitation to stay identical to the file they supplied.
+- The invitation's form posts to `/api/public/rsvp`, which validates with `src/lib/rsvp.ts` and inserts with the server admin client; guests get no direct database access. Why: answers must be saved without exposing other guests' data.
+- Panel access is the `admin` role in `user_roles`, granted by the `assign_owner_role` trigger on signup for the couple's e-mail; reads go through the browser client under row-level security. Why: one owner account, enforced by the database.
+- Links to `/` from React pages use a plain `<a href>`. Why: `/` is a raw document, not a client route.

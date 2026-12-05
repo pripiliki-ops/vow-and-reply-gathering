@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Edição Nº 1 · Andrade Ribeiro</title>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&amp;family=Inter+Tight:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F4F2ED;--ink:#0E0E0E;--red:#D8381F;--grey:#8C8A85;--rule:rgba(14,14,14,.85);--soft:rgba(14,14,14,.66);
+--serif:"Newsreader",Georgia,"Times New Roman",serif;--sans:"Inter Tight","Helvetica Neue",Arial,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#121211;--ink:#F4F2ED;--red:#EE5A3F;--grey:#8C8A85;--rule:rgba(244,242,237,.8);--soft:rgba(244,242,237,.68)}}
+:root[data-theme="dark"]{--paper:#121211;--ink:#F4F2ED;--red:#EE5A3F;--grey:#8C8A85;--rule:rgba(244,242,237,.8);--soft:rgba(244,242,237,.68)}
+*{box-sizing:border-box;margin:0}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 56px)}
+body{background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:20px;line-height:1.55;-webkit-font-smoothing:antialiased}
+body.lock{overflow:hidden;height:100%}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--paper);z-index:30}
+.meta{font-family:var(--sans);font-size:13px;line-height:1.35;color:var(--grey);font-variant-numeric:tabular-nums}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+/* capa */
+#cover{position:fixed;inset:0;z-index:40;background:var(--paper);display:flex;flex-direction:column;justify-content:space-between;padding:calc(22px + env(safe-area-inset-top,0px)) 22px calc(26px + env(safe-area-inset-bottom,0px));transition:transform 1s cubic-bezier(.7,0,.2,1)}
+#cover.open{transform:translateY(-101%)}
+.inner{width:100%;max-width:560px;margin:0 auto}
+.top{display:flex;justify-content:space-between;border-bottom:1px solid var(--rule);padding-bottom:8px}
+.ml{display:block;overflow:hidden;font-weight:500;font-size:min(25vw,128px);line-height:.84;letter-spacing:-.045em;padding-bottom:.04em;font-variation-settings:"opsz" 72}
+.ml span{display:inline-block;transform:translateY(108%);animation:up 1s cubic-bezier(.2,.8,.2,1) calc(var(--i)*65ms + .3s) forwards}
+.ml.b span{animation-delay:calc(var(--i)*65ms + .75s)}
+@keyframes up{to{transform:none}}
+.issue{display:flex;align-items:flex-end;justify-content:space-between;margin-top:26px;border-top:1px solid var(--rule);padding-top:10px}
+.no{font-size:min(30vw,150px);line-height:.8;font-weight:300;font-style:italic;color:var(--red);letter-spacing:-.05em;overflow:hidden;opacity:0;animation:land 1.2s cubic-bezier(.2,.8,.2,1) 1.9s forwards}
+@keyframes land{from{opacity:0;transform:translateY(-40%)}to{opacity:1;transform:none}}
+.dt{font-family:var(--sans);font-weight:500;font-size:15px;text-align:right;line-height:1.3;opacity:0;animation:fade 1s ease 2.6s forwards}
+@keyframes fade{to{opacity:1}}
+.cl{opacity:0;animation:fade 1s ease 3.1s forwards}
+.cl p{font-size:22px;line-height:1.3;max-width:19ch;margin-bottom:18px}
+#openBtn{font:500 16px var(--sans);color:var(--paper);background:var(--ink);border:0;padding:14px 22px;cursor:pointer;width:100%;display:flex;justify-content:space-between}
+/* barra */
+#bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--paper);border-bottom:1px solid var(--rule);height:44px}
+#bar .inner{height:100%;display:flex;align-items:center;justify-content:space-between;padding:0 22px}
+#bar b{font:600 14px var(--sans);letter-spacing:-.01em}
+#prog{position:absolute;left:0;bottom:-1px;height:2px;background:var(--red);width:0}
+#wipe{position:fixed;inset:0;z-index:50;background:var(--red);transform:translateY(101%);pointer-events:none}
+main{max-width:560px;margin:0 auto}
+section{padding:64px 22px 72px;border-bottom:1px solid var(--rule)}
+.head{display:flex;justify-content:space-between;margin-bottom:22px}
+h2{font-weight:500;font-size:clamp(46px,13vw,68px);line-height:.95;letter-spacing:-.035em;margin-bottom:28px;font-variation-settings:"opsz" 72}
+.wp{clip-path:inset(0 0 100% 0);transition:clip-path 1.1s cubic-bezier(.7,0,.2,1)}
+.in .wp,.wp.in{clip-path:inset(0)}
+.fd{opacity:0;transition:opacity 1s ease .2s}.in .fd,.fd.in{opacity:1}
+/* sumário */
+.toc a{display:grid;grid-template-columns:44px 1fr auto;align-items:baseline;gap:6px;text-decoration:none;padding:16px 0;border-top:1px solid var(--rule);transition:padding .35s ease,color .35s}
+.toc a:last-child{border-bottom:1px solid var(--rule)}
+.toc a:hover,.toc a:focus-visible{padding-left:10px;color:var(--red)}
+.toc strong{font-weight:500;font-size:30px;letter-spacing:-.02em;line-height:1.1}
+.toc em{display:block;font-size:17px;color:var(--soft);font-weight:400;line-height:1.3;margin-top:3px}
+/* história */
+.lede{font-size:26px;line-height:1.3;letter-spacing:-.01em;margin-bottom:28px}
+.essay p{margin-bottom:1.1em;max-width:34em}
+.essay p.first::first-letter{float:left;font-size:4.4em;line-height:.78;padding:.06em .09em 0 0;font-weight:500;color:var(--red)}
+.pull{font-style:italic;font-weight:300;font-size:34px;line-height:1.15;letter-spacing:-.02em;margin:38px 0;padding-top:14px;border-top:3px solid var(--red)}
+figure{margin:30px 0}
+.ph{position:relative;aspect-ratio:4/5;overflow:hidden;background:linear-gradient(160deg,#cfc9bd,#9a9488)}
+.ph.w{aspect-ratio:3/2;background:linear-gradient(20deg,#3a3a37,#8a847a)}
+.ph::after{content:attr(data-l);position:absolute;left:12px;bottom:10px;font:13px var(--sans);color:rgba(255,255,255,.85)}
+figcaption{margin-top:8px}
+/* dia */
+.sched{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--rule);border-left:1px solid var(--rule);margin-top:6px}
+.sched div{border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:14px 14px 18px;min-height:150px;display:flex;flex-direction:column;justify-content:space-between}
+.sched .h{font-size:50px;line-height:.9;letter-spacing:-.04em;font-weight:500}
+.sched .big{grid-column:1/-1;min-height:190px;background:var(--red);color:#fff;border-color:var(--rule)}
+.sched .big .meta{color:rgba(255,255,255,.82)}
+.sched .big .h{font-size:92px}
+.sched b{font-weight:500;font-size:22px;line-height:1.15;display:block;margin-top:6px}
+.where{margin-top:30px}
+.where p{font-size:24px;line-height:1.25;letter-spacing:-.01em}
+/* guia */
+.sw{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:26px 0 10px;border:1px solid var(--rule)}
+.sw button{border:0;border-right:1px solid var(--rule);height:96px;cursor:pointer;position:relative;transition:flex .3s}
+.sw button:last-child{border-right:0}
+.sw button[aria-pressed=true]::after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:var(--ink)}
+#swn{min-height:2.6em;font-size:20px}
+.rules{margin-top:26px}
+.rules p{padding:14px 0;border-top:1px solid var(--rule);display:grid;grid-template-columns:90px 1fr;gap:10px}
+/* assine */
+.offer{border:1px solid var(--rule);padding:18px;margin-bottom:26px}
+.offer b{font-size:30px;font-weight:500;letter-spacing:-.02em;line-height:1.1;display:block}
+.offer .p{font-size:46px;line-height:1;letter-spacing:-.03em;margin-top:10px}
+.offer .p s{color:var(--grey);font-size:24px;margin-right:8px}
+form{display:grid;gap:22px}
+label.f{display:block}
+label.f .meta{display:block;margin-bottom:2px}
+input[type=text],input[type=email],textarea{width:100%;font:500 24px var(--serif);color:var(--ink);background:none;border:0;border-bottom:1px solid var(--rule);padding:8px 0;border-radius:0;letter-spacing:-.01em}
+textarea{resize:none;height:64px;font-size:20px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--rule)}
+.opts input{position:absolute;opacity:0}
+.opts span{display:block;padding:14px 12px;font-size:19px;line-height:1.2;cursor:pointer;transition:background .3s,color .3s;height:100%}
+.opts label+label span{border-left:1px solid var(--rule)}
+.opts input:checked+span{background:var(--ink);color:var(--paper)}
+.opts input:focus-visible+span{outline:2px solid var(--red);outline-offset:-4px}
+.step{display:flex;align-items:center;border:1px solid var(--rule);width:max-content}
+.step button{width:48px;height:48px;border:0;background:none;color:var(--ink);font:300 26px var(--sans);cursor:pointer}
+.step output{min-width:56px;text-align:center;font-size:28px;font-weight:500;border-left:1px solid var(--rule);border-right:1px solid var(--rule);line-height:48px}
+.err{color:var(--red);font:500 15px var(--sans);min-height:1.2em}
+.go{font:500 17px var(--sans);background:var(--red);color:#fff;border:0;padding:17px 20px;cursor:pointer;display:flex;justify-content:space-between}
+#rcpt{display:none}
+#rcpt .no2{font-size:96px;line-height:.9;font-style:italic;font-weight:300;color:var(--red);letter-spacing:-.05em}
+#rcpt dl{margin-top:22px;border-top:1px solid var(--rule)}
+#rcpt dl div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--rule);gap:16px}
+footer{padding:48px 22px calc(60px + env(safe-area-inset-bottom,0px))}
+footer .ml{font-size:min(17vw,86px)}footer .ml span{animation:none;transform:none}
+#cur{position:fixed;left:0;top:0;z-index:60;pointer-events:none;width:10px;height:10px;border-radius:50%;background:var(--red);transform:translate(-50%,-50%);display:none;transition:width .25s,height .25s;font:500 11px/1 var(--sans);color:#fff;align-items:center;justify-content:center}
+#cur.on{width:56px;height:56px}
+@media (pointer:fine){#cur{display:flex}}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important;transition-duration:.01s!important}}
+</style>
+</head>
+<body class="lock">
+
+<div id="cover">
+ <div class="inner top"><span class="meta">Edição de casamento</span><span class="meta">Petrópolis, RJ</span></div>
+ <div class="inner">
+  <h1 aria-label="Andrade Ribeiro"><span class="ml" data-t="Andrade"></span><span class="ml b" data-t="Ribeiro"></span></h1>
+  <div class="issue"><div class="no" aria-hidden="true">Nº 1</div><div class="dt">20 de março<br>de 2027</div></div>
+ </div>
+ <div class="inner cl"><p>Helena e Tomás se casam. Esta é a edição de colecionador.</p><button id="openBtn" type="button"><span>Abrir a edição</span><span>p. 02</span></button></div>
+</div>
+<div id="wipe"></div>
+<div id="cur"></div>
+
+<div id="bar"><div class="inner"><b>Edição Nº 1</b><span class="meta" id="sec">Capa</span></div><div id="prog"></div></div>
+
+<main>
+<section id="sumario" data-name="Sumário">
+ <div class="head"><span class="meta">p. 02</span><span class="meta">Andrade Ribeiro, Nº 1</span></div>
+ <h2 class="wp">Nesta edição</h2>
+ <nav class="toc fd" aria-label="Sumário">
+  <a href="#historia"><span class="meta">04</span><strong>A História<em>Como dois leitores se encontraram</em></strong></a>
+  <a href="#dia"><span class="meta">10</span><strong>O Dia<em>Programação, hora a hora</em></strong></a>
+  <a href="#estilo"><span class="meta">14</span><strong>Guia de Estilo<em>Dress code e paleta</em></strong></a>
+  <a href="#assine"><span class="meta">18</span><strong>Assine<em>Confirme sua presença</em></strong></a>
+ </nav>
+</section>
+
+<section id="historia" data-name="A História">
+ <div class="head"><span class="meta">p. 04</span><span class="meta">Reportagem de capa</span></div>
+ <h2 class="wp">A história de duas pessoas, contada devagar</h2>
+ <p class="lede fd">Ela entrou na livraria para fugir da chuva. Ele já estava no corredor de poesia, com o último exemplar nas mãos.</p>
+ <figure class="fd"><div class="ph wp" data-l="Foto 01 · Lisboa, 2019"></div><figcaption class="meta">O primeiro encontro. Substitua por uma foto do casal.</figcaption></figure>
+ <div class="essay fd">
+  <p class="first">Foram seis anos entre cidades, mudanças e mensagens de madrugada. Aprenderam a cozinhar o mesmo prato em fusos diferentes e a medir distâncias em voos, não em quilômetros.</p>
+  <p>Na primavera passada, ele pediu que ela o encontrasse no quintal da avó. Havia café esfriando na mesa e hortênsias demais.</p>
+ </div>
+ <p class="pull fd">“Ela respondeu antes de ele terminar a pergunta.”</p>
+ <figure class="fd"><div class="ph w wp" data-l="Foto 02 · Quintal, 2026"></div><figcaption class="meta">O pedido, entre as hortênsias.</figcaption></figure>
+ <div class="essay fd"><p>Agora convidam quem esteve por perto em cada capítulo para o próximo.</p></div>
+</section>
+
+<section id="dia" data-name="O Dia">
+ <div class="head"><span class="meta">p. 10</span><span class="meta">Sábado</span></div>
+ <h2 class="wp">O dia, em quatro tempos</h2>
+ <div class="sched fd">
+  <div class="big"><span class="meta">Cerimônia</span><span class="h">16h</span><span>No roseiral. Chegue às 15h30.</span></div>
+  <div><span class="h">17h</span><b>Coquetel<span class="meta" style="display:block;font-weight:400">Nas estufas</span></b></div>
+  <div><span class="h">19h</span><b>Jantar<span class="meta" style="display:block;font-weight:400">Sob as árvores</span></b></div>
+  <div style="grid-column:1/-1;min-height:120px"><span class="h">22h</span><b>Festa até o amanhecer<span class="meta" style="display:block;font-weight:400">Última valsa à 1h</span></b></div>
+ </div>
+ <div class="where fd"><span class="meta">Local</span><p>Quinta das Camélias<br>Estrada do Jardim, 480<br>Petrópolis, RJ</p><p class="meta" style="margin-top:10px">Estacionamento no local. Vans saem do hotel parceiro às 15h.</p></div>
+</section>
+
+<section id="estilo" data-name="Guia de Estilo">
+ <div class="head"><span class="meta">p. 14</span><span class="meta">Moda</span></div>
+ <h2 class="wp">O que vestir no jardim</h2>
+ <p class="lede fd">Passeio completo, em tons de terra e verde. O chão é de grama: prefira sapatos baixos ou de salto grosso.</p>
+ <div class="sw fd" role="group" aria-label="Paleta do casamento">
+  <button type="button" style="background:#3B4A3A" data-n="Verde-musgo" data-h="#3B4A3A" aria-pressed="true" aria-label="Verde-musgo"></button>
+  <button type="button" style="background:#A4543B" data-n="Terracota" data-h="#A4543B" aria-pressed="false" aria-label="Terracota"></button>
+  <button type="button" style="background:#D9CDB8" data-n="Areia" data-h="#D9CDB8" aria-pressed="false" aria-label="Areia"></button>
+  <button type="button" style="background:#D8381F" data-n="Vermilion, reservado aos noivos" data-h="#D8381F" aria-pressed="false" aria-label="Vermilion"></button>
+ </div>
+ <p id="swn" class="fd"><b style="font-weight:500">Verde-musgo</b> <span class="meta">#3B4A3A</span></p>
+ <div class="rules fd">
+  <p><span class="meta">Evite</span><span>Branco, off-white e vermilion.</span></p>
+  <p><span class="meta">Clima</span><span>Noites frescas na serra. Leve um xale ou paletó.</span></p>
+  <p><span class="meta">Fotos</span><span>Cerimônia sem celulares. Depois, fotografe à vontade.</span></p>
+ </div>
+</section>
+
+<section id="assine" data-name="Assine" style="border-bottom:0">
+ <div class="head"><span class="meta">p. 18</span><span class="meta">Assinaturas</span></div>
+ <h2 class="wp">Assine esta edição</h2>
+ <div class="offer fd"><span class="meta">Plano único</span><b>Edição completa do dia 20</b><div class="p"><s>R$ 0</s>Grátis</div><p class="meta" style="margin-top:6px">Válido até 20 de janeiro de 2027. Presença de cada assinante garantida.</p></div>
+ <form id="f" class="fd" novalidate>
+  <label class="f"><span class="meta">Nome completo</span><input id="nm" type="text" autocomplete="name"></label>
+  <label class="f"><span class="meta">E-mail</span><input id="em" type="email" autocomplete="email" inputmode="email"></label>
+  <div class="opts" role="radiogroup" aria-label="Presença"><label><input type="radio" name="s" value="Estarei presente"><span>Assino e estarei lá</span></label><label><input type="radio" name="s" value="Não poderei ir"><span>Não poderei ir</span></label></div>
+  <div><span class="meta" style="display:block;margin-bottom:6px">Acompanhantes</span><div class="step"><button type="button" id="mn" aria-label="Menos">−</button><output id="n">0</output><button type="button" id="pl" aria-label="Mais">+</button></div></div>
+  <label class="f"><span class="meta">Restrição alimentar, se houver</span><textarea id="nt"></textarea></label>
+  <p class="err" id="err" role="alert"></p>
+  <button class="go" type="submit"><span>Confirmar assinatura</span><span>→</span></button>
+ </form>
+ <div id="rcpt"><span class="meta">Assinatura confirmada</span><div class="no2" id="rn">Nº 001</div><dl id="rd"></dl><p class="meta" style="margin-top:16px">Guarde esta página. Enviaremos o endereço exato e lembretes por e-mail.</p></div>
+</section>
+</main>
+<footer><div class="inner"><span class="ml" data-t="Até lá."></span><p class="meta" style="margin-top:12px">Helena Ribeiro e Tomás Andrade · 20.03.2027</p></div></footer>
+
+<script>
+(function(){
+document.querySelectorAll(".ml").forEach(function(el){
+ var t=el.getAttribute("data-t"),h="";
+ for(var i=0;i<t.length;i++)h+='<span style="--i:'+i+'">'+(t[i]===" "?"&nbsp;":t[i])+"</span>";
+ el.innerHTML=h});
+var cover=document.getElementById("cover"),wipe=document.getElementById("wipe");
+var rm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+/* revelação */
+function start(){
+ var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.2});
+ document.querySelectorAll(".wp,.fd").forEach(function(e){io.observe(e)});
+ var so=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting)document.getElementById("sec").textContent=x.target.getAttribute("data-name")})},{rootMargin:"-45% 0px -50% 0px"});
+ document.querySelectorAll("section").forEach(function(s){so.observe(s)});
+ var p=document.getElementById("prog");
+ function sc(){var m=document.documentElement.scrollHeight-innerHeight;p.style.width=(m>0?scrollY/m*100:0)+"%"}
+ addEventListener("scroll",sc,{passive:true});sc()}
+document.getElementById("openBtn").onclick=function(){
+ document.body.classList.remove("lock");scrollTo(0,0);cover.classList.add("open");start();
+ setTimeout(function(){cover.style.display="none"},1100)};
+/* wipe entre páginas */
+document.querySelectorAll(".toc a").forEach(function(a){a.onclick=function(e){
+ e.preventDefault();var t=document.querySelector(a.getAttribute("href"));
+ if(rm){t.scrollIntoView();return}
+ wipe.style.transition="transform .45s cubic-bezier(.7,0,.2,1)";wipe.style.transform="translateY(0)";
+ setTimeout(function(){t.scrollIntoView();wipe.style.transition="transform .55s cubic-bezier(.7,0,.2,1)";wipe.style.transform="translateY(-101%)";
+  setTimeout(function(){wipe.style.transition="none";wipe.style.transform="translateY(101%)"},600)},480)}});
+/* paleta */
+var sw=document.querySelectorAll(".sw button");
+sw.forEach(function(b){b.onclick=function(){sw.forEach(function(x){x.setAttribute("aria-pressed",x===b)});
+ document.getElementById("swn").innerHTML='<b style="font-weight:500">'+b.dataset.n+'</b> <span class="meta">'+b.dataset.h+'</span>'}});
+/* assinatura */
+var n=0,nm=document.getElementById("nm"),em=document.getElementById("em");
+function setN(v){n=Math.max(0,Math.min(4,v));document.getElementById("n").textContent=n}
+document.getElementById("pl").onclick=function(){setN(n+1)};
+document.getElementById("mn").onclick=function(){setN(n-1)};
+document.getElementById("f").onsubmit=function(e){
+ e.preventDefault();var s=document.querySelector("input[name=s]:checked"),er=document.getElementById("err");
+ if(!nm.value.trim()){er.textContent="Informe seu nome completo.";nm.focus();return}
+ if(!/^\S+@\S+\.\S+$/.test(em.value)){er.textContent="Informe um e-mail válido, como nome@email.com.";em.focus();return}
+ if(!s){er.textContent="Escolha se você estará presente.";return}
+ er.textContent="";var num=String(100+Math.floor(Math.random()*400));
+ var fm=this;if(fm.busy)return;fm.busy=true;
+ fetch("/api/public/rsvp",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({nome:nm.value.trim(),email:em.value.trim(),situacao:s.value,acompanhantes:n,recado:document.getElementById("nt").value,numero:num})}).then(function(res){if(!res.ok)throw new Error("rsvp");
+ document.getElementById("rn").textContent="Nº "+num;
+ var rows=[["Assinante",nm.value.trim()],["Situação",s.value],["Acompanhantes",String(n)]];
+ document.getElementById("rd").innerHTML=rows.map(function(r){return '<div><span class="meta">'+r[0]+'</span><span></span></div>'}).join("");
+ var sp=document.querySelectorAll("#rd div span:last-child");rows.forEach(function(r,i){sp[i].textContent=r[1]});
+ fm.style.display="none";document.querySelector(".offer").style.display="none";
+ var r=document.getElementById("rcpt");r.style.display="block";r.scrollIntoView({behavior:rm?"auto":"smooth",block:"start"})
+ }).catch(function(){fm.busy=false;er.textContent="Não foi possível enviar sua confirmação. Tente novamente."})};
+/* cursor tipográfico */
+if(matchMedia("(pointer:fine)").matches){
+ var c=document.getElementById("cur");
+ addEventListener("mousemove",function(e){c.style.left=e.clientX+"px";c.style.top=e.clientY+"px"});
+ document.addEventListener("mouseover",function(e){
+  var t=e.target.closest("a,button,label");
+  c.classList.toggle("on",!!t);c.textContent=t?(t.closest(".toc")?"ler":"tocar"):""});
+}
+})();
+</script>
+</body>
+</html>

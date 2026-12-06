@@ -154,7 +154,7 @@ footer .ml{font-size:min(17vw,86px)}footer .ml span{animation:none;transform:non
   <p>Na primavera passada, ele pediu que ela o encontrasse no quintal da avó. Havia café esfriando na mesa e hortênsias demais.</p>
  </div>
  <p class="pull fd">“Ela respondeu antes de ele terminar a pergunta.”</p>
- <figure class="fd"><div class="ph w wp" data-l="Foto 02 · Quintal, 2026" style="background:url('/__l5e/assets-v1/3d40469d-2acb-4312-b9e2-40865fce46f1/casal-foto-02.jpeg') center 78%/cover no-repeat"></div><figcaption class="meta">O pedido, entre as hortênsias.</figcaption></figure>
+ <figure class="fd"><div class="ph w wp" data-l="Foto 02 · Quintal, 2026" style="background:url('/__l5e/assets-v1/b2cf3d90-0587-4d0a-917a-fd23241a0b65/hortensias-foto-02.jpeg') center 70%/cover no-repeat"></div><figcaption class="meta">O pedido, entre as hortênsias.</figcaption></figure>
  <div class="essay fd"><p>Agora convidam quem esteve por perto em cada capítulo para o próximo.</p></div>
 </section>
 

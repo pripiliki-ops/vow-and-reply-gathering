@@ -204,7 +204,7 @@ footer .ml{font-size:min(17vw,86px)}footer .ml span{animation:none;transform:non
  <div id="rcpt"><span class="meta">Assinatura confirmada</span><div class="no2" id="rn">Nº 001</div><dl id="rd"></dl><p class="meta" style="margin-top:16px">Guarde esta página. Enviaremos o endereço exato e lembretes por e-mail.</p></div>
 </section>
 </main>
-<footer><div class="inner"><span class="ml" data-t="Até lá."></span><p class="meta" style="margin-top:12px">Helena e Tomás · 20.03.2027</p></div></footer>
+<footer><div class="inner"><span class="ml" data-t="Até lá."></span><p class="meta" style="margin-top:12px">Helena e Tomás · 20.03.2027</p><p class="meta" style="margin-top:28px"><a href="/painel" style="display:inline-block;padding:14px 14px 14px 0;text-underline-offset:3px">Área dos noivos</a></p></div></footer>
 
 <script>
 (function(){
